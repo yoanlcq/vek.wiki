@@ -21,14 +21,13 @@ Today, especially with Rust's power, it is possible to unconditionnaly have
 genericity, ergonomics, functionality and performance all at once.  
 With `vek`, I hope to provide these core types as generics, while 
 generating high-quality assembly output on specific hardware, when
-appropriate types are used (and you're on Nightly with the `repr_simd` and
-`repr_align` features enabled).
+appropriate types are used (and you're on Nightly with the `repr_simd` feature enabled).
 
 Let's have our cake and eat it too !
 
 ## Can I use it on Stable ?
 
-Yes! The `repr_simd` and `repr_align` features simply do nothing in this case.
+Yes! The `repr_simd` feature simply does nothing in this case.
 
 ## How do I make my crate compile on both Stable and Nightly while using SIMD on Nightly only ?
 
