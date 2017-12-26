@@ -1,5 +1,3 @@
-# On standards
-
 ## Matrix storage layout
 Matrices can be row-major or column-major at your option, because there are use cases for both
 layouts, even though column-major _happens_ to perform better in computer graphics, because
