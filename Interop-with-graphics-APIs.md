@@ -46,7 +46,7 @@ a right-handed one.
 The answer lies in the handedness of Normalized Device Coordinates (NDC).
 It just so happens that, in both Direct3D and OpenGL, NDC space
 is left-handed, because either 0 or -1 is "near", and 1 is "far" (i.e "forward").  
-I know of no other graphics API that reverses this, therefore `vek` assumes it (just like GLM does).
+I know of no other graphics API that reverses this, therefore `vek` assumes it (just like GLM does). Just be careful if you reverse the mapping via `glDepthRange()`.
 
 Therefore, "left-handed" projection matrices map from left-handed (your space) to left-handed (NDC).  
 "Right-handed" projection matrices do some more work since they map from right-handed (your space) to left-handed (NDC).
