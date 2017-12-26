@@ -19,8 +19,9 @@ With this convention, a 4x4 translation matrix is written as follows, regardless
 0 0 0 1
 ```
 
-The `new()` function and `Display` implementation of matrices follow this convention, regardless of storage layout.
-The same goes for indexing by `(i, j)` tuples. No matter the layout, `m[(0, 3)]` always means "1st row, 4th column".
+The `new()` function and `Display` implementation of matrices follow this convention, regardless of storage layout.  
+The same goes for indexing by `(i, j)` tuples. No matter the layout, `m[(0, 3)]` always means "1st row, 4th column".  
+
 Also, the effect of multiplication is not affected by in-memory representation.
 That is, we have :
 
@@ -51,6 +52,7 @@ Cross-layout matrix multiplication is supported. We have
 - `rm * cv -> cv`
 - `rv * cm -> rv`
 - `cm * cv -> cv`
+
 Where `rm` is row-major-matrix, `cm` column-major-matrix, `rv` row-vector and `cv` column-vector.
 
 ## Angular units
@@ -65,8 +67,8 @@ The Unity engine treats every angle as expressed in degrees, and I find this to 
 
 You might have heard about "left-handed" and "right-handed" spaces. Put simply, the only
 difference is how we, as humans, visualize the Z-axis in our mind.  
-In both spaces, X points to what we perceive as "the right" and Y points to what we perceive as "upwards".
-In a left-handed space, Z points to what we perceive as "forwards".
+In both spaces, X points to what we perceive as "the right" and Y points to what we perceive as "upwards".  
+In a left-handed space, Z points to what we perceive as "forwards".  
 In a right-handed space, Z points to what we perceive as "backwards".
 
 To help me remember this, I like to cusp fingers of both my hands such that both thumbs point to the right,
