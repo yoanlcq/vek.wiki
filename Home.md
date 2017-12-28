@@ -23,7 +23,7 @@ performing basic operaton on many elements in the best way allowed by CPU featur
   - Some others;
 - Some other lightweight goodies, not mentioned here so as to avoid cluttering this list.
 
-# Key design goals
+## Key design goals
 
 - Provide high-performance and SIMD support;  
   This goal may or may not be achieved yet, but the architecture was designed from the start to make this less painful;
@@ -34,7 +34,17 @@ performing basic operaton on many elements in the best way allowed by CPU featur
   For instance, LERP, rectangles, `Rgba` and `Extent2` vectors.
 - Be `#![no_std]`.
 
-# Disclaimer
+## `vek` is NOT...
+
+- A general-purpose maths library or BLAS;  
+  The focus is on computer graphics applications ans games. There are other crates such as `nalgebra` for more general-purpose maths.
+- A physics library;  
+  `vek` does appear to provide trivial collision detection functions, but won't go any further. There are many different ways to manage physics and choosing the best one depends on your problem;  
+- A GUI library;  
+  `vek` provides a `Rect` struct, but that doesn't mean it will have a `ColoredRect` or `RectStyle` struct in the future. Essentially, `vek` provides only the very basic stuff people rewrite all the time, so _you_ don't have to write it;  
+  Everybody agrees on what an axis-aligned bounding rectangle should provide - on the other hand, there is no universally accepted way to write GUIs, as the many libraries in the wild show.
+
+## Disclaimer
 
 This crate is still in its alpha days!
 The public API is quite close to being stable, but it hasn't been battle-tested enough.  
