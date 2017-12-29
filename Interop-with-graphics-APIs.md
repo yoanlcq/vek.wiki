@@ -36,8 +36,10 @@ glUniformMatrix4fv(loc, 1, GL_FALSE, &cols);
 ## Know your depth clipping range
 Projection matrix functions are suffixed by either `_zo` or `_no`, which mean, respectively,
 "Zero to One" and "Negative one to One".
-- Direct3D: It's [0; 1].
-- OpenGL: It's [-1; 1]. But, since OpenGL 4.5 (or with the appropriate extension), this can be changed to be [0; 1] with `glClipControl()`.
+- Direct3D and Vulkan: It's [0; 1].  
+  Note that in Vulkan, the Y axis points downwards! [See this article](https://matthewwellings.com/blog/the-new-vulkan-coordinate-system/), for instance.
+- OpenGL: It's [-1; 1].  
+  But, since OpenGL 4.5 (or with the [`GL_ARB_clip_control` extension](https://www.khronos.org/registry/OpenGL/extensions/ARB/ARB_clip_control.txt)), this can be changed to be [0; 1] by using `glClipControl()`.
 
 ## Know your handedness
 Most projection matrix functions have a `_lh` or `_rh` suffix, that tells if they are
