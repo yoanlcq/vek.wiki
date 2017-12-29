@@ -48,10 +48,10 @@ performing basic operaton on many elements in the best way allowed by CPU featur
   `vek` provides a `Rect` struct, but that doesn't mean it will have a `ColoredRect` or `RectStyle` struct in the future.  
   Essentially, `vek` provides only the very basic stuff people rewrite all the time, so _you_ don't have to write it;  
   Everybody agrees on what an axis-aligned bounding rectangle primitive should provide - on the other hand, there is no universally accepted way to write GUIs, as the many libraries in the wild show.
-- An animation package;
+- An animation package;  
   The `Transition` struct is convenient and trivial, yet quite useful on its own.  
   I _could_ picture a fully-fledged animation system (whether 2D or 3D) that makes use of it somewhere, but it's the same problem with GUIs and physics: the best way to go is too context-dependant, and `vek` won't attempt to dictate it.
-- A Digital Sound Processing (DSP) package;
+- A Digital Sound Processing (DSP) package;  
   In the future I would like `vek` to offer optimized "mass-processing" functions but they must remain simple.  
   In the meantime, you may still build your own.
 
