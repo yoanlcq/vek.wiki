@@ -1,3 +1,5 @@
+At some point you're probably going to need to send vectors and/or matrices to graphics APIs such as OpenGL, Direct3D, Vulkan, etc.
+
 ## Know your storage layout (for matrices)
 Did you pick row-major or column-major ?  
 Either way, if you plan to send a matrix to OpenGL
