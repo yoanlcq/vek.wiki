@@ -61,7 +61,7 @@ So, why aren't vectors implemented as arrays ? Well, because IMO, the following 
 ```rust
 let v = Vec4 { elements: [0, 1, 2, 3] };
 let x = v.x();
-v.x() = 42;
+*v.x_mut() = 42;
 ```
 Compared to:
 ```rust
