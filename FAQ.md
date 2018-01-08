@@ -53,7 +53,7 @@ In particular, disabling the `repr_simd` feature should divide build times by ap
 
 Borrowing members of packed `struct`s is unsafe
 [see #46043](https://github.com/rust-lang/rust/issues/46043).  
-One of the numerous implication of this is that packed `struct`s cannot contain members that implement `Drop`.  
+One of the numerous implications of this is that packed `struct`s cannot contain members that implement `Drop`.  
 So, this would mean goodbye to `Vec4<BigInt>`.
 
 Arguably, this is weird, because vectors are essentially arrays, and getting a reference to an array's element is safe.  
