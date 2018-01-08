@@ -1,3 +1,18 @@
+## The `map()` methods allow for concise element-wise conversions
+
+If you need that `Vec3<i32>` cast to a `Vec3<f32>` (or any other type), you may do so via `map()`:
+
+```rust
+let v = Vec3::<i32>::zero(); // or any value, really
+let v = v.map(|x| x as f32);
+```
+
+This is also the way to go for LERP-ing integer vectors or getting the average of a `Rgba<u8>`: Convert to float, perform the operation, then convert back to integers (optionally using `round()`, `ceil()`, etc).
+
+All matrix types have `map()` too, which works the same way. In addition, row-major matrices have `map_rows()` and column-major ones have `map_cols()` (for, respectively, performing some operation on rows or columns).
+
+Some geometric constructs (such as `Rect` and `Aabr`) also have `map()`. If you would like other types to have a `map()` API, feel free to suggest that in an issue!
+
 ## Generic input parameters allow for nicer ways to express intent
 
 You'll often encounter function signatures such as this one (from `Mat4`) :
