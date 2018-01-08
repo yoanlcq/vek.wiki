@@ -27,7 +27,7 @@ The same goes for indexing by `(i, j)` tuples. No matter the layout, `m[(0, 3)]`
 Also, the effect of multiplication is not affected by in-memory representation.
 That is, we have :
 
-```
+```rust
 use vek::Vec2;
 use vek::mat::row_major::Mat2 as Rows2;
 use vek::mat::column_major::Mat2 as Cols2;
