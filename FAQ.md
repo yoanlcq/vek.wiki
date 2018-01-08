@@ -70,8 +70,10 @@ let x = v.x;
 v.x = 42;
 ```
 
-So we're in quite a bind here. The choice I've made was to remove `repr(packed)` but still have tests
-that demonstrate that members are actually packed (at least for basic types).
+Also, no, I don't find `v[0]` or `v[1]` to be _acceptable_ as the _only_ way to access elements. It's a `Vec4`, I want proper `x`, `y`, `z` and `w` elements.
+
+The choice I've made was to remove `repr(packed)` but still have tests
+that demonstrate that members are actually packed (at least for basic types). And it makes sense ! If it's legal to make an array of any type `T`, then a `#[repr(C)]` struct containing only `T` members has all reasons to be laid out as an array.
 
 In any case, don't forget you may safely convert a vector to an array with `into_array()`.  
 
