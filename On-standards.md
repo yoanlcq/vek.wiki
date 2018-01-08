@@ -4,7 +4,7 @@ layouts, even though column-major _happens_ to perform better in computer graphi
 the `matrix * column_vector` product is more efficient with this layout.
 
 **Row-major and column-major only describe a matrix's in-memory layout - it has no
-impact on their effect or meaning as transforms!**
+impact on their effect or meaning as transforms in this library!**
 
 In the docs and the code, matrix elements are written as `Mij`,
 where i is the row index and j is the column index, independently of storage layout.
