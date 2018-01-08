@@ -3,6 +3,8 @@ Matrices can be row-major or column-major at your option, because there are use 
 layouts, even though column-major _happens_ to perform better in computer graphics, because
 the `matrix * column_vector` product is more efficient with this layout.
 
+Put simply, a matrix structure is said to be "row-major" when it is stored as an array of rows. Likewise, it is said to be "column-major" when it is stored as an array of columns.
+
 **Row-major and column-major only describe a matrix's in-memory layout - it has no
 impact on their effect or meaning as transforms in this library!**
 
