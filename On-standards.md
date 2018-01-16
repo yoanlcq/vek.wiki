@@ -79,7 +79,8 @@ and both index fingers point upwards. Then, see where the middle fingers natural
 **It is important to note that this doesn't change the underlying maths**, only the way we visualize our 3D space.  
 No matter the convention, the cross product of "positive X" with "positive Y" always yields "positive Z".  
 
-Want an opinion ? Left-handed feels more natural to me. It's also the convention adopted by the Unity engine (not that I'm a huge fan of Unity though).
+Want an opinion ? Left-handed feels more natural to me. It's also the convention adopted by the Unity engine (not that I'm a huge fan of Unity though).  
+<img src="https://pbs.twimg.com/media/CPMUP9bUwAAcDr8.jpg" width=600>
 
 The general consensus appears to be that it's best to pick one convention and make sure to stick to it
 throughout the codebase. It's important to know the caveats, otherwise you're in for a lot of confusion.
