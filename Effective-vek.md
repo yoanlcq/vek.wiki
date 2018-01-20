@@ -1,3 +1,5 @@
+_This page lacks some more content. There are quite a bunch of interesting tricks `vek` allows for._
+
 ## The `map()` methods allow for concise element-wise conversions
 
 If you need that `Vec3<i32>` cast to a `Vec3<f32>` (or any other type), you may do so via `map()`:
