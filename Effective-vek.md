@@ -62,7 +62,7 @@ assert_eq!(a.shuffled(1), Vec4::broadcast(1));
 ## There are cases where generic input parameters would cause confusion
 
 For instance, indexing a matrix with a `Vec2` is not allowed; If it was, what would the meaning be ?  
-Would `x` mean "row index" because it is the first elemnt, or "column index" because it represents a horizontal offset ?  
+Would `x` mean "row index" because it is the first element, or "column index" because it represents a horizontal offset ?  
 Therefore, you can only index matrices with explicit `(i, j)` tuples, `i` being the row index and `j` the column index.
 
 _(Another way is to index the public member, like `m.cols[j][i]` or `m.rows[i][j]`)._
