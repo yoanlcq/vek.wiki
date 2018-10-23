@@ -7,7 +7,7 @@ An overview of features follows.
 - General-purpose vectors: `Vec2<T>`, `Vec3<T>`, `Vec4<T>`. They have uses for representing
 points or directions in euclidian spaces.
 - "Data crunching" vectors: `Vec8<T>`, `Vec16<T>`, `Vec32<T>`, `Vec64<T>`, useful for
-performing basic operaton on many elements in the best way allowed by CPU features.
+performing basic operations on many elements in the best way allowed by CPU features.
 - RGB color vectors: `Rgb<T>`, `Rgba<T>`. They have extended functionality related to color.
 - Texture coordinate vectors: `Uv<T>`, `Uvw<T>`;
 - Spatial extent vectors: `Extent2<T>`, `Extent3<T>`, for representing width, height and depth.
