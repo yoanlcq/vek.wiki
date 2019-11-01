@@ -55,11 +55,7 @@ performing basic operations on many elements in the best way allowed by CPU feat
   In the future I would like `vek` to offer optimized "mass-processing" functions but they must remain simple.  
   In the meantime, you may still build your own.
 
-## Disclaimer
-
-This crate is in its beta days!
-The public API is quite close to being stable, but it hasn't been battle-tested enough.   
-Issues and bug reports are very welcome!
+## About optimizations
 
 `vek` was designed with the intent to provide high performance and SIMD support.  
 Right now, the focus is more on the API itself than optimization details, which means
