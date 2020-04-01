@@ -9,6 +9,11 @@ Also fixed warnings about deprecated use of `mem::uninitialized()`.
 ## True `no_std` support
 A new `no_std` target was added to the Travis CI script as well, to test for regressions.
 
+To compile on `no_std`, specify the vek dependency in Cargo.toml like so :
+
+[dependencies]
+vek = { version = "0.10.0", default-features = false, features = ["libm"] }
+
 ## Updated all dependencies
 In particular, the `approx` crate, with new traits, which is a breaking change.
 
