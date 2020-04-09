@@ -1,3 +1,7 @@
+# 0.10.1
+
+Merged [PR #49](https://github.com/yoanlcq/vek/pull/49), adding support for `Aabb::projected_point()` and `Aabb::distance_from_point()`. Thanks @zesterer!
+
 # 0.10.0
 
 The minor version was increased from 0.9 because this version introduces minor breaking changes, due to updated dependencies, and minor changes to the API. Please note that this is to be expected from a crate which major version is 0.
