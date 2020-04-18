@@ -1,3 +1,7 @@
+# 0.10.2
+
+Merged [PR #50](https://github.com/yoanlcq/vek/pull/50), fixing an issue where the `column_major` matrix module used `create` instead of `self`, meaning that e.g `vek::mat::repr_simd::Mat3` would actually use `repr_c`. Thanks @Veykril!
+
 # 0.10.1
 
 Merged [PR #49](https://github.com/yoanlcq/vek/pull/49), adding support for `Aabb::projected_point()` and `Aabb::distance_from_point()`. Thanks @zesterer!
