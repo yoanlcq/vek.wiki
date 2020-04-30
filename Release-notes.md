@@ -1,6 +1,6 @@
 # 0.10.3
 
-Fixed [issue #52], by adding an implementation of `as_()` using `AsPrimitive` for vector types.
+Fixed [issue #52](https://github.com/yoanlcq/vek/issues/52), by adding an implementation of `as_()` using `AsPrimitive` for vector types.
 
 # 0.10.2
 
