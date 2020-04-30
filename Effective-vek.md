@@ -9,6 +9,8 @@ let v = Vec3::<i32>::zero(); // or any value, really
 let v = v.map(|x| x as f32);
 ```
 
+(Note that since 0.10.3, you should consider `let v: Vec4<f32> = v.as_();`, which uses `AsPrimitive`, for trivial safe conversions).
+
 This is also the way to go for LERP-ing integer vectors or getting the average of a `Rgba<u8>`: Convert to float, perform the operation, then convert back to integers (optionally using `round()`, `ceil()`, etc).
 
 All matrix types have `map()` too, which works the same way. In addition, row-major matrices have `map_rows()` and column-major ones have `map_cols()` (for, respectively, performing some operation on rows or columns).
