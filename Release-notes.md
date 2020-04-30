@@ -1,3 +1,7 @@
+# 0.10.3
+
+Fixed [issue #52], by adding an implementation of `as_()` using `AsPrimitive` for vector types.
+
 # 0.10.2
 
 Merged [PR #50](https://github.com/yoanlcq/vek/pull/50), fixing an issue where the `column_major` matrix module used `crate` instead of `self`, meaning that e.g `vek::mat::repr_simd::Mat3` would actually use `repr_c`. Thanks @Veykril!
