@@ -1,6 +1,10 @@
+# 0.10.4
+
+Fixed unfortunate `#![missing_docs]` warnings in `geom.rs` since the additions of `as_()`; I was using double-slash comments instead of triple-slash.
+
 # 0.10.3
 
-Fixed [issue #52](https://github.com/yoanlcq/vek/issues/52), by adding an implementation of `as_()` using `AsPrimitive` for vector types.
+Fixed [issue #52](https://github.com/yoanlcq/vek/issues/52), by adding an implementation of `as_()` using `AsPrimitive` for vector types, as well as matrices and most geometric shapes.
 
 # 0.10.2
 
