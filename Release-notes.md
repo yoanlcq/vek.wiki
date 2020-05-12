@@ -1,3 +1,35 @@
+# 0.11.0
+
+The minor version was increased from 0.10 due to a breaking change in the trait requirements for `sum()` (and `product()`), which in turn impacts `dot()`, which impacts many other functions.  
+
+The changes in this version were motivated by unacceptably low performance in debug builds, as reported in [#53](https://github.com/yoanlcq/vek/issues/53). It does turn out that I've been a bit too "iterator-happy".
+
+Breaking changes :
+- The requirement for `VecX::sum()` is now `T: Add<Output=T>` instead of `T: std::iter::Sum`.  
+- The requirement for `VecX::product()` is now `T: Mul<Output=T>` instead of `T: std::iter::Product`.
+
+New features:
+- `map3()` and `apply3()`. They are like `map2()` and `apply2()` but with yet an extra argument, which is supposedly useful for operations such as fused-multiply add; `mul_add()` could be implemented with `map3()`, but does not actually use it.
+
+Improvements:
+- All reduction operations on vectors have been made as fast as possible, thanks to ~advanced hacker techniques~ macro magic, at least for the `repr_c` case (I mean, the `repr_simd` module does not yet try to be more clever).
+  The optimization applies to:
+  - Approximate equality between two vectors;
+  - Vector comparisons which return a boolean vector of the same dimension;
+  - `sum()`, which improves the performance of `dot()`, which in turn improves the performance of `magnitude()`, etc;
+  - `product()`;
+  - `hadd()`;
+  - `is_any_negative()`, `are_all_positive()`;
+  - `reduce_xxx()`-style functions;
+  - ... and probably some others I have missed.
+  
+  The optimization consists of:
+  - Preventing the use of iterators entirely;
+  - Directly using struct members, without any unneded transform;
+  - Directly using the required operator, instead of possibly using `map()` or `map2()` which could introduce some overhead.
+  - Taking advantage of short-circuit semantics for logical operators such as `&&` and `||`.
+
+
 # 0.10.4
 
 Fixed unfortunate `#![missing_docs]` warnings in `geom.rs` since the additions of `as_()`; I was using double-slash comments instead of triple-slash.
