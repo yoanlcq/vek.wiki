@@ -1,3 +1,13 @@
+# 0.11.1
+
+This release has two features:
+- Merged PR [#55](https://github.com/yoanlcq/vek/pull/55) (Reenable caret versions instead of tilde versions);
+- Introduced the (super experimental!) `platform_intrinsics` feature, which is obviously disabled by default.
+
+The `platform_intrinsics` feature enables the use of LLVM SIMD intrinsics for common vector operations such as Add Mul, etc, for `repr_simd` vectors, using [RFC 1199](https://github.com/rust-lang/rfcs/blob/master/text/1199-simd-infrastructure.md).  
+Since this is based on an unstable and not-well-documented feature, expect possible internal compiler errors or runtime issues when trying it for the first time.  
+In most cases however, it should be fine, and could provide good performance boosts in specific scenarios, both in debug and release builds.
+
 # 0.11.0
 
 The minor version was increased from 0.10 due to a breaking change in the trait requirements for `sum()` (and `product()`), which in turn impacts `dot()`, which impacts many other functions.  
