@@ -1,3 +1,7 @@
+# 0.11.2
+
+Fixed issue [#56](https://github.com/yoanlcq/vek/issues/56).
+
 # 0.11.1
 
 This release has two features:
