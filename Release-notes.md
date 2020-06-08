@@ -1,6 +1,6 @@
 # 0.11.2
 
-Fixed issue [#56](https://github.com/yoanlcq/vek/issues/56).
+Fixed issue [#56](https://github.com/yoanlcq/vek/issues/56): rgb(a) and image features compile error.
 
 # 0.11.1
 
