@@ -1,3 +1,9 @@
+# 0.12.0
+
+Merged PR [#58](https://github.com/yoanlcq/vek/pull/58), "Make Display impl respect formatting parameters". In very rare occurences, this may be a breaking change, hence the minor version bump.  
+Updated docs according to [#59](https://github.com/yoanlcq/vek/issues/59), about undefined behavior in primitive casts.
+
+
 # 0.11.2
 
 Fixed issue [#56](https://github.com/yoanlcq/vek/issues/56): rgb(a) and image features compile error.
