@@ -1,3 +1,7 @@
+# 0.12.1
+
+Fixed [#60](https://github.com/yoanlcq/vek/issues/60) about a build error since Rust 2020-10-04 during macro expansion.
+
 # 0.12.0
 
 Merged PR [#58](https://github.com/yoanlcq/vek/pull/58), "Make Display impl respect formatting parameters". In very rare occurences, this may be a breaking change, hence the minor version bump.  
