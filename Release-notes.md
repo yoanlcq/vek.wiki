@@ -1,3 +1,9 @@
+# 0.13.0
+
+Fixed [#64](https://github.com/yoanlcq/vek/issues/64) about outdated/insecure dependencies.  
+Also added `cargo audit` to CI scripts.  
+Also migrated from `travis-ci.org` to `travis-ci.com`.
+
 # 0.12.1
 
 Fixed [#60](https://github.com/yoanlcq/vek/issues/60) about a build error since Rust 2020-10-04 during macro expansion.
