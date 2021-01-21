@@ -1,3 +1,9 @@
+# 0.13.1
+
+Fixed [#65](https://github.com/yoanlcq/vek/issues/64).  
+The change rewrites `fn min(a: V, b: V)` into `fn min(a: V0, b: V1)` where `V`, `V0` and `V1` all implement `Into<Self>`.  
+Because the function called `.into()` on its arguments anyway, there was no reason to enforce that `a` and `b` were of the same type.
+
 # 0.13.0
 
 Fixed [#64](https://github.com/yoanlcq/vek/issues/64) about outdated/insecure dependencies.  
