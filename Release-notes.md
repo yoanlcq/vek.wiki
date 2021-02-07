@@ -1,6 +1,16 @@
+# 0.14.0
+Fixed [#66](https://github.com/yoanlcq/vek/issues/66).  
+The change forces vector types in the `repr_simd` to actually use `#[repr(C)]` if their length is non-power-of-two.  
+This is necessary due to evolving requirements in the Rust compiler; the other alternatives would have been either to completely remove these types, or to add an extra "unused" member. Both are breaking changes and complex to implement.  
+
+If you were using `Vec3` and `Rgb` types from `repr_simd` modules and are that concerned about efficiency, consider using `Vec4` and `Rgba` instead.
+
+Also deprecated some opinionated functions, that assumed a specific mapping from XYZ axii to perceived directions.  
+To illustrate: `Vec3::right()` should not be used, because it assumed that the X axis was defined to point to the right, which is not always true; in Unreal Engine 4 for instance, the X axis is defined as the "forward vector". 
+
 # 0.13.1
 
-Fixed [#65](https://github.com/yoanlcq/vek/issues/64).  
+Fixed [#65](https://github.com/yoanlcq/vek/issues/65).  
 The change rewrites `fn min(a: V, b: V)` into `fn min(a: V0, b: V1)` where `V`, `V0` and `V1` all implement `Into<Self>`.  
 Because the function called `.into()` on its arguments anyway, there was no reason to enforce that `a` and `b` were of the same type.
 
