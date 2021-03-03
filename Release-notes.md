@@ -1,3 +1,9 @@
+# 0.14.1
+Merged [#70](https://github.com/yoanlcq/vek/pull/70).  
+Fixed [#71](https://github.com/yoanlcq/vek/issues/71).  
+
+Thanks to `with_x()`, `with_y()`, `with_z()`, `with_w()`, and `From<(Vec2<T>, T)> for Vec3<T>` (with similar conversions for Vec4 etc), converting a vector into a bigger vector type is now easier and prettier.
+
 # 0.14.0
 Fixed [#66](https://github.com/yoanlcq/vek/issues/66).  
 The change forces vector types in the `repr_simd` to actually use `#[repr(C)]` if their length is non-power-of-two.  
