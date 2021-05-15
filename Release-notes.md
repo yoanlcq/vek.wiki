@@ -1,3 +1,11 @@
+# 0.15.1
+
+Fixed [#75](https://github.com/yoanlcq/vek/issues/75); some crates are now exported via `pub extern crate`.
+
+# 0.15.0
+
+??? Seems like I forgot to record what happened there.
+
 # 0.14.1
 Merged [#70](https://github.com/yoanlcq/vek/pull/70).  
 Fixed [#71](https://github.com/yoanlcq/vek/issues/71).  
