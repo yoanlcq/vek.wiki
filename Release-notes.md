@@ -4,7 +4,7 @@ Fixed [#75](https://github.com/yoanlcq/vek/issues/75); some crates are now expor
 
 # 0.15.0
 
-??? Seems like I forgot to record what happened there.
+Fixed [#73](https://github.com/yoanlcq/vek/issues/73).
 
 # 0.14.1
 Merged [#70](https://github.com/yoanlcq/vek/pull/70).  
