@@ -1,3 +1,6 @@
+# 0.15.4
+Fixed [#80](https://github.com/yoanlcq/vek/issues/80) by adding optional `bytemuck` support.
+
 # 0.15.1
 
 Fixed [#75](https://github.com/yoanlcq/vek/issues/75); some crates are now exported via `pub extern crate`.
