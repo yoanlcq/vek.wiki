@@ -1,3 +1,6 @@
+# 0.15.5
+Fixed [#81](https://github.com/yoanlcq/vek/issues/81) by adding methods that both normalize a vector and return the previous magnitude in one operation.
+
 # 0.15.4
 Fixed [#80](https://github.com/yoanlcq/vek/issues/80) by adding optional `bytemuck` support.
 
