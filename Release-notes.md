@@ -1,3 +1,6 @@
+# 0.15.6
+Fixed [#82](https://github.com/yoanlcq/vek/issues/82) by upgrading `rustc_version` dependency to 0.4
+
 # 0.15.5
 Fixed [#81](https://github.com/yoanlcq/vek/issues/81) by adding methods that both normalize a vector and return the previous magnitude in one operation.
 
