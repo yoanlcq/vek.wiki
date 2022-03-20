@@ -1,3 +1,6 @@
+# 0.15.7
+Merged [#84](https://github.com/yoanlcq/vek/issues/84); upgrade `approx` to 0.5 and add a recursion limit for rustc
+
 # 0.15.6
 Fixed [#82](https://github.com/yoanlcq/vek/issues/82) by upgrading `rustc_version` dependency to 0.4
 
