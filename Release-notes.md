@@ -1,3 +1,6 @@
+# 0.15.8
+Fixed [#85](https://github.com/yoanlcq/vek/issues/85); fix some compile-time issues with SIMD intrinsics and provide adapted APIs (in particular, reduction and element-wise comparison operations).
+
 # 0.15.7
 Merged [#84](https://github.com/yoanlcq/vek/issues/84); upgrade `approx` to 0.5 and add a recursion limit for rustc
 
