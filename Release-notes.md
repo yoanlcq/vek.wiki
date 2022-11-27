@@ -1,3 +1,6 @@
+# 0.15.9
+Fixes for [#86](https://github.com/yoanlcq/vek/issues/86); implement more traits from `num-traits`, such as `CheckedAdd`.
+
 # 0.15.8
 Fixed [#85](https://github.com/yoanlcq/vek/issues/85); fix some compile-time issues with SIMD intrinsics and provide adapted APIs (in particular, reduction and element-wise comparison operations).
 
