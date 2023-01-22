@@ -1,3 +1,6 @@
+# 0.15.10
+Fixes for [#89](https://github.com/yoanlcq/vek/issues/89); provide optional dependency on the `az` crate.
+
 # 0.15.9
 Fixes for [#86](https://github.com/yoanlcq/vek/issues/86); implement more traits from `num-traits`, such as `CheckedAdd`.
 
