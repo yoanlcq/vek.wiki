@@ -1,3 +1,6 @@
+# 0.16.0
+Merged [#92](https://github.com/yoanlcq/vek/issues/92); implement `bytemuck`'s `Zeroable` and `Pod` on matrices and quaternions.
+
 # 0.15.10
 Fixes for [#89](https://github.com/yoanlcq/vek/issues/89); provide optional dependency on the `az` crate.
 
