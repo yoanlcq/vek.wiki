@@ -1,3 +1,6 @@
+# 0.16.1
+Merged [#94](https://github.com/yoanlcq/vek/issues/94); Hotfix for changes in [#92](https://github.com/yoanlcq/vek/issues/92) because it actually didn't compile with the `bytemuck` feature, whoops... I too forgot to specify it when compiling.
+
 # 0.16.0
 Merged [#92](https://github.com/yoanlcq/vek/issues/92); implement `bytemuck`'s `Zeroable` and `Pod` on matrices and quaternions.
 
