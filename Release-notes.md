@@ -1,3 +1,9 @@
+# 0.17.0
+Merged [#95](https://github.com/yoanlcq/vek/pull/95); Fix compatibility with latest nightly toolchain version, replacing use of `platform_intrinsics` with `core_intrinsics`.  
+After this, I realized there was a crapton of warnings which I took some time to fix.  
+
+Time went from 2022 to 2024 really quick eh?
+
 # 0.16.1
 Merged [#94](https://github.com/yoanlcq/vek/issues/94); Hotfix for changes in [#92](https://github.com/yoanlcq/vek/issues/92) because it actually didn't compile with the `bytemuck` feature, whoops... I too forgot to specify it when compiling.
 
