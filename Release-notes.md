@@ -2,7 +2,7 @@
 [#99](https://github.com/yoanlcq/vek/pull/99)
 
 # 0.17.1
-TODO: look for what happened in the history
+[#96](https://github.com/yoanlcq/vek/pull/96)
 
 # 0.17.0
 Merged [#95](https://github.com/yoanlcq/vek/pull/95); Fix compatibility with latest nightly toolchain version, replacing use of `platform_intrinsics` with `core_intrinsics`.  
